@@ -1,0 +1,307 @@
+/* Global Styling */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #f5f3ff;
+  color: #292344;
+}
+
+/* Main Application */
+
+.app {
+  min-height: 100vh;
+}
+
+/* Header */
+
+.header {
+  background: linear-gradient(135deg, #7652c4, #50358e);
+  color: white;
+  padding: 30px 8%;
+}
+
+.header h1 {
+  font-size: 30px;
+  margin-bottom: 8px;
+}
+
+.header p {
+  font-size: 16px;
+  opacity: 0.9;
+}
+
+/* Main Container */
+
+.container {
+  width: 90%;
+  max-width: 1250px;
+  margin: 35px auto;
+}
+
+/* Dashboard Heading */
+
+.top-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.top-section h2 {
+  font-size: 26px;
+  margin-bottom: 8px;
+}
+
+.top-section p {
+  color: #777;
+}
+
+/* Buttons */
+
+.add-btn {
+  background: #6c4ab6;
+  color: white;
+  border: none;
+  padding: 13px 22px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.add-btn:hover {
+  background: #50358e;
+  transform: translateY(-2px);
+}
+
+/* Statistics Card */
+
+.stats-card {
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  width: 280px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+  margin-bottom: 30px;
+  border-left: 5px solid #7652c4;
+}
+
+.stats-card h3 {
+  color: #777;
+  margin-bottom: 15px;
+}
+
+.stats-card h1 {
+  color: #6c4ab6;
+  font-size: 40px;
+}
+
+/* Student Section */
+
+.student-section {
+  background: white;
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+  margin-bottom: 25px;
+  overflow-x: auto;
+}
+
+.student-section h2 {
+  color: #50358e;
+  font-size: 23px;
+  margin-bottom: 22px;
+}
+
+/* Search Input */
+
+.search-input {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #ded6f2;
+  border-radius: 8px;
+  margin-bottom: 22px;
+  font-size: 15px;
+  outline: none;
+  background: white;
+  color: #292344;
+}
+
+.search-input:focus {
+  border-color: #7652c4;
+  box-shadow: 0 0 5px rgba(118,82,196,0.2);
+}
+
+.search-input::placeholder {
+  color: #999;
+}
+
+/* Registration Form */
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+form input {
+  padding: 14px;
+  border: 1px solid #ded6f2;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+  background: white;
+  color: #292344;
+}
+
+form input:focus {
+  border-color: #7652c4;
+}
+
+/* Cancel Button */
+
+.cancel-btn {
+  background: #777;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 7px;
+  cursor: pointer;
+  width: fit-content;
+}
+
+.cancel-btn:hover {
+  background: #555;
+}
+
+/* Student Table */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 750px;
+}
+
+th, td {
+  padding: 16px;
+  border-bottom: 1px solid #eee;
+  text-align: left;
+}
+
+th {
+  background: #f0ebff;
+  color: #50358e;
+  font-size: 15px;
+}
+
+td {
+  color: #444;
+  font-size: 15px;
+}
+
+tbody tr:hover {
+  background: #faf9ff;
+}
+
+/* Edit Button */
+
+.edit-btn {
+  background: #2196f3;
+  color: white;
+  border: none;
+  padding: 9px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin: 3px;
+}
+
+.edit-btn:hover {
+  background: #1565c0;
+}
+
+/* Delete Button */
+
+.delete-btn {
+  background: #e53935;
+  color: white;
+  border: none;
+  padding: 9px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin: 3px;
+}
+
+.delete-btn:hover {
+  background: #b71c1c;
+}
+
+/* Empty Table Message */
+
+td[colspan="6"] {
+  text-align: center;
+  color: #888;
+  padding: 30px;
+}
+
+/* Mobile Responsive Design */
+
+@media (max-width: 768px) {
+
+  .header {
+    padding: 25px 5%;
+  }
+
+  .header h1 {
+    font-size: 23px;
+  }
+
+  .container {
+    width: 94%;
+  }
+
+  .top-section {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .stats-card {
+    width: 100%;
+  }
+
+  .student-section {
+    padding: 18px;
+  }
+
+  .student-section h2 {
+    font-size: 20px;
+  }
+
+}
+
+@media (max-width: 480px) {
+
+  .header h1 {
+    font-size: 20px;
+  }
+
+  .header p {
+    font-size: 14px;
+  }
+
+  .add-btn {
+    width: 100%;
+  }
+
+  .stats-card h1 {
+    font-size: 32px;
+  }
+
+}
